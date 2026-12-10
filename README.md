@@ -34,9 +34,6 @@ All of this with minimal config and setup, so your `pyproject.toml` file stays c
     <a href="https://github.com/espressif/cz-plugin-espressif/actions/workflows/plugin-tests.yml">
       <img alt="GitHub workflow Tests Pytest" src="https://img.shields.io/github/actions/workflow/status/espressif/cz-plugin-espressif/.github%2Fworkflows%2Fplugin-tests.yml?branch=master&logo=pytest&logoColor=white&label=Tests&link=https%3A%2F%2Fgithub.com%2Fespressif%2Fcz-plugin-espressif%2Factions%2Fworkflows%2Fplugin-tests.yml">
     </a>
-    <a href="https://github.com/espressif/cz-plugin-espressif/actions/workflows/sync-jira.yml">
-      <img alt="GitHub workflow SyncJira" src="https://img.shields.io/github/actions/workflow/status/espressif/cz-plugin-espressif/.github%2Fworkflows%2Fsync-jira.yml?branch=master&logo=jirasoftware&label=Sync with Jira&link=https%3A%2F%2Fgithub.com%2Fespressif%2Fcz-plugin-espressif%2Factions%2Fworkflows%2Fsync-jira.yml">
-    </a>
     <a href="https://github.com/espressif/cz-plugin-espressif/actions/workflows/code-ql.yml">
       <img alt="GitHub workflow CodeQL" src="https://img.shields.io/github/actions/workflow/status/espressif/cz-plugin-espressif/.github%2Fworkflows%2Fcode-ql.yml?branch=master&label=CodeQL">
     </a>
